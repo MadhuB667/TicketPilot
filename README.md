@@ -57,7 +57,7 @@ The `.env` file contains the API key and must never be committed to GitHub.
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/MadhuB667/TicketPilot.git
 cd TicketPilot
 ```
 
@@ -177,4 +177,4 @@ This project was developed as part of Week 1 of the AI Engineer Internship at **
 ---
 
 **Project:** TicketPilot – Support Order Assistant  
-**Developer:** Srividhya Gudla
+**Developer:** Madhavi Praneetha Bhagavathi
