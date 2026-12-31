@@ -35,6 +35,7 @@ TicketPilot/
 │
 ├── main.py
 ├── requirements.txt
+├── tickets.json       # Sample customer support tickets for Week 2
 ├── .env
 ├── .gitignore
 └── README.md
@@ -169,6 +170,53 @@ Through this project, I learned:
 - How to execute Python functions requested by an LLM.
 - How to return tool results to an LLM.
 - How to build a basic tool-calling workflow.
+
+
+## Week 2 – Multi-Tool Triage Agent
+
+In Week 2, I extended TicketPilot to handle customer support tickets. Instead of only checking order status, the agent can now identify the type of issue, check order details, and check refund eligibility before preparing a reply.
+
+### Tools Added
+
+- **classify_ticket_category(text):** Classifies a ticket into billing, shipping, bug, or other using keyword-based rules.
+- **lookup_order_status(order_id):** Checks the current status of an order. This function was carried forward from Week 1.
+- **check_refund_eligibility(order_id):** Checks whether an order is eligible for a refund review based on the sample order data and demo rules.
+
+### How It Works
+
+1. The agent reads customer tickets from `tickets.json`.
+2. It classifies each ticket based on the issue mentioned.
+3. Depending on the ticket, it calls the required tools to get more information.
+4. The tool results are sent back to Gemini.
+5. Gemini uses the results to prepare a reply for the customer.
+
+The agent can call more than one tool for a ticket when required. For example, a refund request may need both the order status and refund eligibility checks.
+
+### Safety Limit
+
+A maximum of five tool-call rounds is allowed for each ticket. If the agent reaches this limit, it displays a warning and stops instead of continuing indefinitely.
+
+### Testing
+
+I tested the agent using 10 sample tickets covering billing issues, delivery problems, refund requests, application errors, login problems, and general enquiries.
+
+I also tested the safety limit separately and made changes to the classification rules and system prompt after reviewing some incorrect outputs.
+
+### Running the Project
+
+To process all sample tickets:
+
+```bash
+python main.py
+```
+
+To test the safety limit:
+
+```bash
+python main.py --test-safety-cap
+```
+
+**Note:** The tickets and order details are sample data. Refund eligibility is checked using simple demo rules and does not represent an actual company's refund policy.
 
 ## Acknowledgement
 
