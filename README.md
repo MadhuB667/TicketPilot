@@ -218,6 +218,42 @@ python main.py --test-safety-cap
 
 **Note:** The tickets and order details are sample data. Refund eligibility is checked using simple demo rules and does not represent an actual company's refund policy.
 
+## Week 3 – RAG for Policy-Grounded Replies
+
+In Week 3, I added a policy search feature to TicketPilot so that the agent can refer to policy documents before replying to customer queries.
+
+### What I Added
+
+- Created five policy documents covering refunds, shipping, returns, escalation, and general support.
+- Added text chunking and embeddings using Gemini.
+- Stored generated embeddings in a JSON cache so they can be reused.
+- Implemented `search_policy_docs()` to find relevant policy information.
+- Added policy search as a tool alongside the existing Week 2 tools.
+- Updated the agent to include policy file names and chunk IDs in its replies.
+- Added retry handling for temporary Gemini API errors.
+
+### Testing
+
+I tested the agent with the sample support tickets and checked whether it retrieved the correct policy information before replying.
+
+I also tested questions about information that was not available in the policy documents. The agent correctly stated that it could not confirm the information instead of making up an answer.
+
+### Running the Week 3 Tests
+
+To test policy search:
+
+```bash
+python main.py --test-policy-search
+```
+
+To process all sample tickets:
+
+```bash
+python main.py
+```
+
+**Note:** The policy documents used in this project are sample documents created for testing purposes.
+
 ## Acknowledgement
 
 This project was developed as part of Week 1 of the AI Engineer Internship at **SkillMe**.
