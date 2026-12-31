@@ -1,0 +1,72 @@
+[
+  {
+    "ticket_id": "T001",
+    "subject": "Order has not arrived",
+    "body": "My order A123 was supposed to arrive, but I still haven't received it. Please check the delivery status.",
+    "customer_email": "alex@example.com",
+    "order_id": "A123"
+  },
+  {
+    "ticket_id": "T002",
+    "subject": "Refund request",
+    "body": "I cancelled my order E202 and would like to know whether I am eligible for a refund.",
+    "customer_email": "sarah@example.com",
+    "order_id": "E202"
+  },
+  {
+    "ticket_id": "T003",
+    "subject": "Payment deducted twice",
+    "body": "I was charged twice for the same purchase. Please check this billing issue.",
+    "customer_email": "john@example.com",
+    "order_id": "B456"
+  },
+  {
+    "ticket_id": "T004",
+    "subject": "Application keeps crashing",
+    "body": "The shopping application crashes whenever I try to open my cart.",
+    "customer_email": "emma@example.com",
+    "order_id": null
+  },
+  {
+    "ticket_id": "T005",
+    "subject": "Delivery status update",
+    "body": "My order D101 says out for delivery. Could you confirm its current status?",
+    "customer_email": "david@example.com",
+    "order_id": "D101"
+  },
+  {
+    "ticket_id": "T006",
+    "subject": "Damaged product and refund",
+    "body": "I received my order C789 but the product was damaged. I want to return it and request a refund.",
+    "customer_email": "lisa@example.com",
+    "order_id": "C789"
+  },
+  {
+    "ticket_id": "T007",
+    "subject": "Unable to log in",
+    "body": "I cannot log in to my account even after resetting my password.",
+    "customer_email": "michael@example.com",
+    "order_id": null
+  },
+  {
+    "ticket_id": "T008",
+    "subject": "Order still processing",
+    "body": "My order B456 has been processing for several days. Please provide an update.",
+    "customer_email": "olivia@example.com",
+    "order_id": "B456"
+  },
+  {
+    "ticket_id": "T009",
+    "subject": "Incorrect amount charged",
+    "body": "The amount charged to my account is higher than the displayed product price.",
+    "customer_email": "james@example.com",
+    "order_id": "F303"
+  },
+  {
+    "ticket_id": "T010",
+    "subject": "General product enquiry",
+    "body": "I would like to know more about your product warranty and return policies.",
+    "customer_email": "sophia@example.com",
+    "order_id": null
+  }
+]
